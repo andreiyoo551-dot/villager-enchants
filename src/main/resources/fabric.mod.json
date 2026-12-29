@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "pickenchant",
+  "version": "1.0.0",
+  "name": "Pick Enchant",
+  "description": "Sneak + right-click a librarian to choose its enchanted book.",
+  "environment": "*",
+  "entrypoints": { "main": ["com.example.pickenchant.PickEnchant"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
